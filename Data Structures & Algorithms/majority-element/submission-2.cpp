@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) {
+        int cand = nums[0], cnt = 0;
+        for(int x : nums){
+            if(cnt == 0)
+                cand = x;
+            if(x == cand)
+            cnt++;
+            else cnt--;
+            
+        }
+        return cand;
+    }
+};
